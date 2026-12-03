@@ -30,11 +30,12 @@ button[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-col
 .dot{width:12px;height:12px;border-radius:50%}
 #again{background:var(--accent);border-color:var(--accent);color:var(--ground)}
 </style>
+<link rel="stylesheet" href="surprises.css">
 
 <main>
-  <h1>Happy Birthday, Vasundhara</h1>
-  <p>These flowers are for you. Tap them to shake loose a few petals.</p>
-  <div id="stage"><canvas id="c" role="img" aria-label="A hand-tied bouquet of roses, peonies, tulips, anemones, daisies and lavender, with a card that reads Happy Birthday Vasundhara"></canvas></div>
+  <h1>Happy Birthday Month, Vasundhara</h1>
+  <p>These flowers are for you. A new surprise waits below, every day of December.</p>
+  <div id="stage"><canvas id="c" role="img" aria-label="A hand-tied bouquet of roses, peonies, tulips, anemones, daisies and lavender, with a card that reads Happy Birthday Month Vasundhara"></canvas></div>
   <nav id="bar"><button id="again" type="button">Arrange a new one</button></nav>
 </main>
 
@@ -300,7 +301,7 @@ function card(time){
     ctx.fillStyle="#d9b56a"; ctx.beginPath(); ctx.arc(0,11,7,0,TAU); ctx.fill();
     ctx.textAlign="center"; ctx.textBaseline="alphabetic";
     ctx.fillStyle="#4a3138"; ctx.font='italic 500 42px "Cormorant Garamond",Georgia,serif';
-    ctx.fillText("Happy Birthday",0,65,350);
+    ctx.fillText("Happy Birthday Month",0,65,350);
     ctx.fillStyle=dp; ctx.font='78px "Great Vibes","Snell Roundhand",cursive';
     ctx.fillText("Vasundhara",0,141,350);
   });
@@ -365,4 +366,5 @@ build(); resize(); if(!calm) redraw();
 Promise.all([document.fonts.load('78px "Great Vibes"'),document.fonts.load('italic 500 42px "Cormorant Garamond"')]).then(()=>{if(calm) redraw()}).catch(()=>{});
 })();
 </script>
+<script src="surprises.js"></script>
 </html>
